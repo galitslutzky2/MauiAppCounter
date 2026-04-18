@@ -1,0 +1,67 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="MauiAppCounter.MainPage">
+
+    <ScrollView>
+        <VerticalStackLayout
+            Padding="30,0"
+            Spacing="25">
+            <Image
+                Source="logo.png"
+                HeightRequest="185"
+                Aspect="AspectFit"
+                SemanticProperties.Description="dot net bot in a race car number eight" />
+
+           
+
+            <Label 
+                x:Name="CounterLbl"
+                Text="Hello!"
+                FontSize="30"
+                HorizontalOptions="Center"
+                HorizontalTextAlignment="Center"
+                SemanticProperties.HeadingLevel="Level1" />
+
+            <Label
+                Text="GalCounter. Version 1.0"
+                FontSize="10"
+                 HorizontalOptions="Center"
+                HorizontalTextAlignment="Center"
+                SemanticProperties.HeadingLevel="Level2"
+                SemanticProperties.Description="Welcome to dot net Multi platform App U I" />
+
+            <Button
+                x:Name="CounterBtnPlus"
+                Text="Add One" 
+                SemanticProperties.Hint="Counts the number of times you click"
+                Clicked="OnCounterClickedP"
+                HorizontalOptions="Fill" />
+
+            <Button
+             x:Name="CounterBtnMinus"
+             Text="Remove The Last One" 
+             SemanticProperties.Hint="Counts the number of times you click"
+             Clicked="OnCounterClickedM"
+             HorizontalOptions="Fill" />
+
+            <Button
+                x:Name="TimesDetailsBtn"
+                Text="Time Details"
+                BackgroundColor="#3B82F6"
+                SemanticProperties.Hint="Shows a detailed list of click times"
+                Clicked="OnTimesDetailsClicked"
+                HorizontalOptions="Fill" />
+
+            <Button
+                x:Name="ResetBtn"
+                Text="RESET"
+                BackgroundColor="#2ECC71"
+                SemanticProperties.Hint="Resets the counter and clears saved click times"
+                Clicked="OnResetClicked"
+                TextColor="White"
+                HorizontalOptions="Fill" />
+        </VerticalStackLayout>
+    </ScrollView>
+
+</ContentPage>
